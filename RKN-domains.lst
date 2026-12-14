@@ -13,7 +13,6 @@ auth0.openai.com
 cdn.openaimerge.com
 cdn.platform.openai.com
 cdn.workos.com
-challenges.cloudflare.com
 chat.openai.com
 desktop.chat.openai.com
 forwarder.workos.com
@@ -139,7 +138,6 @@ ton.org
 stel.com
 
 # Whatsapp
-facebook.com
 fbcdn.net 
 fbsbx.com 
 wa.me 
@@ -184,7 +182,6 @@ graph.whatsapp.com
 graph.whatsapp.net 
 lerecords.whatsapp.com 
 lerequest.whatsapp.com 
-m.facebook.com 
 m.whatsapp.com 
 media.whatsapp.com 
 media-ams1-1.cdn.whatsapp.net 
@@ -231,8 +228,6 @@ xl.whatsapp.com
 wwwl.whatsapp.com 
 dl.bintray.com 
 akamai.bintray.com 
-googleusercontent.com 
-amazonaws.com
 circlecrewpinkcrowd.com
 
 # Google + Youtube
@@ -244,15 +239,10 @@ ytimg.com
 ggpht.com
 gvt1.com
 youtube-nocookie.com
-googleapis.com
-google.com
 youtube.googleapis.com
 pscp.tv
 gstatic.com
-fburl.com
-play.google.com
-google.ru
-googleusercontent.com 
+fburl.com 
 deepmind.com
 deepmind.google
 geller-pa.googleapis.com
@@ -268,19 +258,10 @@ gemini.google.com
 notebooklm.google.com
 clients6.google.com
 notebooklm.google
-jules.google
-jules.google.com
-labs.google
 aisandbox-pa.googleapis.com
 stitch.withgoogle.com
 robinfrontend-pa.googleapis.com
-aida.googleapis.com
-antigravity-pa.googleapis.com
-antigravity.googleapis.com
-antigravity.google
 antigravity-unleash.goog
-firebaseinstallations.googleapis.com
-speechs3proto2-pa.googleapis.com
 
 # Other
 4pda.to
@@ -305,8 +286,6 @@ roblox.com
 rbxcdn.com
 robloxdev.com
 rbxinfra.net
-ovhcloud.com
-hetzner.com
 hdrezka.ag
 hdrezka.ac
 hdrezka.me
@@ -344,10 +323,5 @@ discord-activities.com
 discordactivities.com
 discordsays.com
 discord-attachments-uploads-prd.storage.googleapis.com
-digitalocean.com
-cloudfront.net
-cloudflare.com
-one.one.one.one
-cloudflarestatus.com
 cdnjs.com
 geohide.ru
